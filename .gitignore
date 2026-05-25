@@ -1,0 +1,59 @@
+# Python cache/artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and archives
+data/coco_subset/
+data/coco_subset_controlnet*/
+data/raw_coco/
+data/raw_coco_images/
+data/*.zip
+*.zip
+
+# Model checkpoints and exported weights
+checkpoints/*
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# TensorBoard and profiler output
+runs/*
+profiler_traces/*
+notebooks/runs/*
+notebooks/profiler_traces/*
+*.pt.trace.json
+
+# Generated experiment artifacts
+outputs/figures/*
+outputs/predictions/*
+outputs/metrics/*.json
+outputs/metrics/*.csv
+notebooks/outputs/
+notebooks/checkpoints/
+
+# Keep placeholder files if present
+!data/README.md
+!outputs/
+!outputs/.gitkeep
+!outputs/figures/.gitkeep
+!outputs/predictions/.gitkeep
+!outputs/metrics/.gitkeep
+!checkpoints/.gitkeep
+!runs/.gitkeep
+!profiler_traces/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db

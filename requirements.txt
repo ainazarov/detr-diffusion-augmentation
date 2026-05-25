@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+transformers
+pycocotools
+torchmetrics
+tensorboard
+torch-tb-profiler
+matplotlib
+pillow
+tqdm
+numpy
+ipywidgets
+diffusers
+accelerate
+safetensors
+opencv-python
