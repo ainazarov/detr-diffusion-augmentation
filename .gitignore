@@ -37,6 +37,7 @@ notebooks/profiler_traces/*
 
 # Generated experiment artifacts
 outputs/figures/*
+!outputs/figures/showcase.jpg
 outputs/predictions/*
 outputs/metrics/*.json
 outputs/metrics/*.csv
