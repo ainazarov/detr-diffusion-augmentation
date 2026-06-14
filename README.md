@@ -1,3 +1,5 @@
+![DETR + Diffusion Augmentation Showcase](outputs/figures/showcase.jpg)
+
 # DETR + Diffusion Augmentation Ablation Study
 
 This repository is a compact object-detection ablation study: fine-tune DETR on a COCO animal subset, then test whether synthetic rare-class images from Stable Diffusion + ControlNet improve validation performance.
